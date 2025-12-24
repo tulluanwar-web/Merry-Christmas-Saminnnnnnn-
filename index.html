@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Merry Christmas Saminnn ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #8b0000, #013220);
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 70px 20px;
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: 300;
+    }
+
+    .tree {
+      font-size: 6rem;
+      margin: 20px 0;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px gold; }
+      to { text-shadow: 0 0 25px gold; }
+    }
+
+    .love-letter {
+      max-width: 800px;
+      margin: 30px auto;
+      background: rgba(255,255,255,0.15);
+      padding: 30px;
+      border-radius: 25px;
+      line-height: 1.8;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    }
+
+    .gifts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      padding: 40px 30px;
+    }
+
+    .gift {
+      background: rgba(255,255,255,0.18);
+      border-radius: 25px;
+      padding: 25px;
+      transition: transform 0.4s;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    .gift:hover {
+      transform: scale(1.08);
+    }
+
+    .gift span {
+      font-size: 3rem;
+    }
+
+    footer {
+      padding: 40px 20px;
+      background: rgba(0,0,0,0.35);
+    }
+
+    iframe {
+      border-radius: 15px;
+      margin-top: 20px;
+      max-width: 95%;
+    }
+
+    /* Snow */
+    .snow {
+      position: fixed;
+      top: -10px;
+      color: white;
+      user-select: none;
+      pointer-events: none;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      to { transform: translateY(110vh); }
+    }
+
+    /* Hearts */
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 20px;
+      animation: floatUp 6s linear infinite;
+    }
+
+    @keyframes floatUp {
+      to { transform: translateY(-110vh); opacity: 0; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎄 Merry Christmas Saminnn 🎄</h1>
+  <h2>You are my favorite miracle ❤️</h2>
+  <div class="tree">🎄✨🎁</div>
+</header>
+
+<section class="love-letter">
+  <h2>💌 A Letter For You</h2>
+  <p>
+    My dearest Saminnn,<br><br>
+    This Christmas I wanted to give you something made from my heart.
+    You are the most beautiful part of my life, and every moment with you feels warmer than winter lights.
+    Thank you for being my happiness, my peace, and my dream.
+    <br><br>
+    Forever yours ❤️
+  </p>
+</section>
+
+<section class="gifts">
+  <div class="gift"><span>🎁</span><h3>My Heart</h3><p>Completely yours.</p></div>
+  <div class="gift"><span>💍</span><h3>My Promise</h3><p>Always by your side.</p></div>
+  <div class="gift"><span>🌹</span><h3>Romance</h3><p>Every single day.</p></div>
+  <div class="gift"><span>⭐</span><h3>Future</h3><p>Us, forever.</p></div>
+  <div class="gift"><span>❄️</span><h3>Warmth</h3><p>Even in winter.</p></div>
+  <div class="gift"><span>❤️</span><h3>Love</h3><p>Never-ending.</p></div>
+</section>
+
+<footer>
+  <h2>🎶 Last Christmas 🎶</h2>
+  <p>This song reminds me of you 💖</p>
+  <iframe width="380" height="215"
+    src="https://www.youtube.com/embed/E8gmARGvPlI"
+    title="Last Christmas - Wham!"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+  <p style="margin-top:20px;">Made with ❤️ just for Saminnn</p>
+</footer>
+
+<script>
+  // Snow
+  for (let i = 0; i < 50; i++) {
+    const snow = document.createElement('div');
+    snow.className = 'snow';
+    snow.innerText = '❄';
+    snow.style.left = Math.random() * 100 + 'vw';
+    snow.style.fontSize = (Math.random() * 10 + 10) + 'px';
+    snow.style.animationDuration = (Math.random() * 5 + 5) + 's';
+    document.body.appendChild(snow);
+  }
+
+  // Hearts
+  for (let i = 0; i < 20; i++) {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.innerText = '❤️';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+    document.body.appendChild(heart);
+  }
+</script>
+
+</body>
+</html>
